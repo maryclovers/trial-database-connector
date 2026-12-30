@@ -1,4 +1,4 @@
-# Trial database connector
+# AI Connector for Trial Data
 
 Picture a trial manager who needs to know which patients have a missing weight before a meeting at 10, and the only person who can write the query is off sick. I built a connector that lets Claude look it up for them. You ask in plain English, it looks in the trial database, and it shows you the rows it used so you can go and find the originals. It can read everything and change nothing.
 
