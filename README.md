@@ -44,4 +44,4 @@ claude mcp add trial-database -- python "$(pwd)/server.py"
 
 The data is the [CDISC](https://www.cdisc.org) pilot study, published for practice and hosted by [PHUSE](https://github.com/phuse-org/phuse-scripts) under the MIT licence.
 
-Built by Clovers Akitoye with AI-assisted development.
+Built by Clovers Akitoye.
